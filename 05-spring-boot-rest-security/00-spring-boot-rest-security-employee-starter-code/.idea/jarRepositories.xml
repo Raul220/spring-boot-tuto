@@ -2,6 +2,11 @@
 <project version="4">
   <component name="RemoteRepositoriesConfiguration">
     <remote-repository>
+      <option name="id" value="arq-almaas-maven-snapshots-local" />
+      <option name="name" value="arq-almaas-maven-snapshots-local" />
+      <option name="url" value="https://repo.maven.apache.org/maven2" />
+    </remote-repository>
+    <remote-repository>
       <option name="id" value="central" />
       <option name="name" value="Central Repository" />
       <option name="url" value="https://repo.maven.apache.org/maven2" />
@@ -15,6 +20,21 @@
       <option name="id" value="jboss.community" />
       <option name="name" value="JBoss Community repository" />
       <option name="url" value="https://repository.jboss.org/nexus/content/repositories/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="arq-bsm-maven-public" />
+      <option name="name" value="arq-bsm-maven-public" />
+      <option name="url" value="https://artifacts.cloud.caixabank.com/artifactory/arq-bsm-maven-public" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="arq-bsm-maven-public-almaas" />
+      <option name="name" value="arq-bsm-maven-public-almaas" />
+      <option name="url" value="https://artifacts.cloud.caixabank.com/artifactory/arq-almaas-maven-public" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="maven-public" />
+      <option name="name" value="arq-openservices-maven-public" />
+      <option name="url" value="https://repo.maven.apache.org/maven2" />
     </remote-repository>
   </component>
 </project>
